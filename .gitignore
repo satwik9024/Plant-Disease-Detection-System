@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+venv310/
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Project-specific generated files
+trained_plant_disease_model.keras
+training_hist.json
+settings.json
+
+# User and Admin details files (add specific filenames here)
+# Example:
+# credentials.json
+# config.ini
+# *.log
