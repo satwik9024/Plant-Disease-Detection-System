@@ -18,11 +18,11 @@ To set up and run this project locally, follow these steps:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/username/Plant-Disease-Detection-System.git
+git clone https://github.com/satwik9024/Plant-Disease-Detection-System.git
 cd Plant-Disease-Detection-System-main/Plant-Disease-Detection-System-main/Plant Disease Detection System for Sustainable Agriculture
 ```
 
-Replace `https://github.com/username/Plant-Disease-Detection-System.git` with the actual repository URL if this project is hosted on GitHub.
+Replace `https://github.com/satwik9024/Plant-Disease-Detection-System.git` with the actual repository URL if this project is hosted on GitHub.
 
 ### 2. Create and activate a virtual environment (Recommended)
 
